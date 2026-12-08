@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.cache/
+out*/
+test/
+/tmp/
+*.ab1.bak
+20*_*_screen.tsv
+20*_*_variants.tsv
+20*_*_report.html
+.venv/
+venv/
